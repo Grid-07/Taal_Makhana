@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Taal — Premium Makhana | Pure Goodness of Nature</title>
+<meta name="description" content="Taal Premium Makhana — hand-harvested lotus seeds from the ponds of Mithila, Bihar. Sun-dried, sand-roasted and polished by hand. Rich in protein, rich in fibre, 100% lotus seed." />
+<meta name="theme-color" content="#072A24" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Taal — Premium Makhana | Pure Goodness of Nature" />
+<meta property="og:description" content="Hand-harvested lotus seeds from the ponds of Mithila, Bihar. Sun-dried, sand-roasted and polished by hand. One ingredient. Nine months of patience." />
+<meta property="og:image" content="assets/pouch.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Taal Premium Makhana",
+  "brand": { "@type": "Brand", "name": "Taal" },
+  "description": "Large-grade lotus seeds, dry-roasted in sand and hand-polished in Mithila, Bihar. Ingredients: lotus seed.",
+  "image": "assets/pouch.jpg",
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "Bihan Enterprises",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Chainpur, Chikni Tola",
+      "addressLocality": "Saharsa",
+      "addressRegion": "Bihar",
+      "postalCode": "852212",
+      "addressCountry": "IN"
+    }
+  },
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "100 g",
+    "calories": "382 kcal",
+    "fatContent": "0.5 %",
+    "carbohydrateContent": "84.9 %",
+    "proteinContent": "9.5 %",
+    "cholesterolContent": "0 mg"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ══ Preloader ══ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="assets/taal-logo.svg" alt="" class="loader__logo" />
+  <div class="loader__bar"><span></span></div>
+</div>
+
+<!-- ══ SVG sprite ══ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="lotus" viewBox="0 0 100 100">
+      <path d="M50 6c9 12 13 24 13 34 0 12-6 20-13 26-7-6-13-14-13-26 0-10 4-22 13-34Z" />
+      <path d="M50 30c11 5 19 14 23 24 3 8 4 15 3 21-8 2-16 0-23-5-6-5-9-12-9-20 0-8 2-14 6-20Z" />
+      <path d="M50 30c-11 5-19 14-23 24-3 8-4 15-3 21 8 2 16 0 23-5 6-5 9-12 9-20 0-8-2-14-6-20Z" />
+      <path d="M50 46c14 0 26 6 34 15-5 9-14 15-25 16-6 .6-11-.4-15-2.6" />
+      <path d="M50 46c-14 0-26 6-34 15 5 9 14 15 25 16 6 .6 11-.4 15-2.6" />
+    </symbol>
+
+    <symbol id="ico-pond" viewBox="0 0 48 48">
+      <path d="M6 33c4-2 7-2 11 0s7 2 11 0 7-2 11 0" />
+      <path d="M6 39c4-2 7-2 11 0s7 2 11 0 7-2 11 0" />
+      <path d="M24 8c5 3 8 7 8 11 0 4-3 7-8 7s-8-3-8-7c0-4 3-8 8-11Z" />
+      <path d="M24 12v14" />
+    </symbol>
+    <symbol id="ico-harvest" viewBox="0 0 48 48">
+      <path d="M8 20h32l-3 16a4 4 0 0 1-4 3H15a4 4 0 0 1-4-3L8 20Z" />
+      <path d="M16 20c0-6 3.6-10 8-10s8 4 8 10" />
+      <circle cx="19" cy="29" r="2.2" /><circle cx="28" cy="27" r="2.2" /><circle cx="24" cy="34" r="2.2" />
+    </symbol>
+    <symbol id="ico-sun" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="8" />
+      <path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.6 10.6l3.5 3.5M33.9 33.9l3.5 3.5M37.4 10.6l-3.5 3.5M14.1 33.9l-3.5 3.5" />
+    </symbol>
+    <symbol id="ico-grade" viewBox="0 0 48 48">
+      <circle cx="13" cy="16" r="6" /><circle cx="31" cy="13" r="4" /><circle cx="33" cy="31" r="7" />
+      <path d="M6 40h36" />
+    </symbol>
+    <symbol id="ico-fire" viewBox="0 0 48 48">
+      <path d="M8 26h32c0 9-7 15-16 15S8 35 8 26Z" />
+      <path d="M4 26h40" />
+      <path d="M24 19c4-3 4-7 2-11 6 3 8 9 5 13" />
+      <path d="M18 19c-2-3-1-6 1-8" />
+    </symbol>
+    <symbol id="ico-pearl" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="11" />
+      <path d="M24 4v4M24 40v4M4 24h4M40 24h4M10 10l3 3M35 35l3 3M38 10l-3 3M13 35l-3 3" />
+      <circle cx="20" cy="20" r="3" />
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ══ Nav ══ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__brand" aria-label="Taal — home">
+      <img src="assets/taal-logo.svg" alt="Taal Premium Makhana" />
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#story">Origin</a>
+      <a href="#craft">The Craft</a>
+      <a href="#nutrition">Nutrition</a>
+      <a href="#rituals">Rituals</a>
+      <a href="#trade">Trade</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="#pack" class="btn btn--ghost btn--sm">Shop the Pack</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ══ Mobile menu ══ -->
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links" aria-label="Mobile">
+    <a href="#story"><em>01</em> Origin</a>
+    <a href="#craft"><em>02</em> The Craft</a>
+    <a href="#pack"><em>03</em> The Pack</a>
+    <a href="#nutrition"><em>04</em> Nutrition</a>
+    <a href="#rituals"><em>05</em> Rituals</a>
+    <a href="#trade"><em>06</em> Trade</a>
+  </nav>
+  <div class="menu__foot">
+    <p>Saharsa · Bihar · India</p>
+    <p>FSSAI Lic. No. 10426280000009</p>
+  </div>
+</div>
+
+<main>
+
+<!-- ══ Hero ══ -->
+<section class="hero" id="home">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__mandala" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <g class="mandala-spin">
+        <circle cx="100" cy="100" r="96" />
+        <circle cx="100" cy="100" r="78" stroke-dasharray="1 7" />
+        <circle cx="100" cy="100" r="58" />
+        <g class="mandala-petals">
+          <use href="#lotus" x="76" y="4" width="48" height="48" />
+          <use href="#lotus" x="76" y="4" width="48" height="48" transform="rotate(45 100 100)" />
+          <use href="#lotus" x="76" y="4" width="48" height="48" transform="rotate(90 100 100)" />
+          <use href="#lotus" x="76" y="4" width="48" height="48" transform="rotate(135 100 100)" />
+          <use href="#lotus" x="76" y="4" width="48" height="48" transform="rotate(180 100 100)" />
+          <use href="#lotus" x="76" y="4" width="48" height="48" transform="rotate(225 100 100)" />
+          <use href="#lotus" x="76" y="4" width="48" height="48" transform="rotate(270 100 100)" />
+          <use href="#lotus" x="76" y="4" width="48" height="48" transform="rotate(315 100 100)" />
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow reveal">Mithila · Bihar · India</p>
+      <h1 class="hero__title reveal" data-delay="1">
+        Makhana,<br />
+        <span class="ital">as it was</span><br />
+        meant to be.
+      </h1>
+      <p class="hero__lede reveal" data-delay="2">
+        Lotus seeds drawn by hand from the ponds of Mithila, dried under an open sun,
+        roasted in hot sand and polished until they gleam. One ingredient. Nine months of patience.
+      </p>
+      <div class="hero__cta reveal" data-delay="3">
+        <a href="#pack" class="btn btn--gold">Shop the Pack</a>
+        <a href="#craft" class="btn btn--line">
+          <span>The Craft</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </a>
+      </div>
+      <ul class="hero__stats reveal" data-delay="4">
+        <li><strong>382</strong><span>kcal / 100g</span></li>
+        <li><strong>9.5<span>%</span></strong><span>protein</span></li>
+        <li><strong>0.5<span>%</span></strong><span>fat</span></li>
+        <li><strong>0<span>mg</span></strong><span>cholesterol</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__product">
+      <div class="hero__plinth" aria-hidden="true"></div>
+      <img src="assets/pouch-cut.png" alt="Taal Premium Makhana pouch — emerald green pack with gold detailing" class="hero__pouch" />
+      <div class="hero__badge">
+        <span class="hero__badge-ring">Pure Goodness<br />of Nature</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#story" class="hero__scroll" aria-label="Scroll to origin">
+    <span>Scroll</span><i></i>
+  </a>
+</section>
+
+<!-- ══ Marquee ══ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Goodness from Nature <em>✦</em> Pure Goodness of Nature <em>✦</em> Taste of Royal Tradition <em>✦</em> Rich in Protein <em>✦</em> Premium Hand-picked Quality <em>✦</em> Rich in Fibre <em>✦</em></span>
+    <span>Goodness from Nature <em>✦</em> Pure Goodness of Nature <em>✦</em> Taste of Royal Tradition <em>✦</em> Rich in Protein <em>✦</em> Premium Hand-picked Quality <em>✦</em> Rich in Fibre <em>✦</em></span>
+  </div>
+</div>
+
+<!-- ══ Origin ══ -->
+<section class="story section" id="story">
+  <div class="wrap">
+    <div class="story__grid">
+      <div class="story__visual">
+        <figure class="frame">
+          <svg class="frame__art" viewBox="0 0 600 720" role="img" aria-label="Illustration of a lotus pond at dawn in Mithila">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0f6353" />
+                <stop offset="42%" stop-color="#0a4238" />
+                <stop offset="100%" stop-color="#062621" />
+              </linearGradient>
+              <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f2dda6" stop-opacity=".5" />
+                <stop offset="45%" stop-color="#e8cd8e" stop-opacity=".13" />
+                <stop offset="100%" stop-color="#e8cd8e" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <rect width="600" height="720" fill="url(#sky)" />
+            <rect x="18" y="18" width="564" height="684" fill="none" stroke="#c9a24b" stroke-opacity=".22" />
+
+            <!-- sun -->
+            <circle cx="300" cy="184" r="190" fill="url(#sunGlow)" />
+            <circle cx="300" cy="184" r="44" fill="#f0d79a" opacity=".88" />
+            <circle cx="300" cy="184" r="64" fill="none" stroke="#c9a24b" stroke-opacity=".35" stroke-dasharray="1 7" />
+
+            <!-- distant treeline -->
+            <path d="M18 330c34-14 52 4 78-5s40 9 66 2 44 10 72 3 48 9 76 2 46 9 74 2 50 7 76 0 60 5 84-3"
+                  fill="none" stroke="#c9a24b" stroke-opacity=".28" stroke-width="1.2" />
+
+            <!-- water -->
+            <g fill="none" stroke="#c9a24b" stroke-width="1.1">
+              <path d="M18 356q42-9 84 0t84 0 84 0 84 0 84 0 84 0" stroke-opacity=".3" />
+              <path d="M18 392q46-9 92 0t92 0 92 0 92 0 92 0" stroke-opacity=".2" />
+              <path d="M18 428q50-9 100 0t100 0 100 0 100 0" stroke-opacity=".14" />
+              <path d="M18 636q50-9 100 0t100 0 100 0 100 0" stroke-opacity=".16" />
+            </g>
+            <!-- sun reflection -->
+            <g stroke="#f0d79a" stroke-linecap="round">
+              <path d="M264 356h72" stroke-opacity=".45" stroke-width="2" />
+              <path d="M274 376h52" stroke-opacity=".3" stroke-width="2" />
+              <path d="M282 398h36" stroke-opacity=".2" stroke-width="2" />
+            </g>
+
+            <!-- lotus in bloom -->
+            <g fill="none" stroke="#e8cd8e" stroke-linejoin="round">
+              <g stroke-width="1.15" stroke-opacity=".85">
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(-62)" />
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(-46)" />
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(-30)" />
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(-15)" />
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(0)" />
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(15)" />
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(30)" />
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(46)" />
+                <path d="M0 0 C -28.5 -63 -23.4 -123 0 -150 C 23.4 -123 28.5 -63 0 0 Z" transform="translate(300 520) rotate(62)" />
+              </g>
+              <g stroke-width="1.1" stroke-opacity=".95">
+                <path d="M0 0 C -19.9 -43.7 -16.4 -85.3 0 -104 C 16.4 -85.3 19.9 -43.7 0 0 Z" transform="translate(300 520) rotate(-38)" />
+                <path d="M0 0 C -19.9 -43.7 -16.4 -85.3 0 -104 C 16.4 -85.3 19.9 -43.7 0 0 Z" transform="translate(300 520) rotate(-22)" />
+                <path d="M0 0 C -19.9 -43.7 -16.4 -85.3 0 -104 C 16.4 -85.3 19.9 -43.7 0 0 Z" transform="translate(300 520) rotate(-7)" />
+                <path d="M0 0 C -19.9 -43.7 -16.4 -85.3 0 -104 C 16.4 -85.3 19.9 -43.7 0 0 Z" transform="translate(300 520) rotate(7)" />
+                <path d="M0 0 C -19.9 -43.7 -16.4 -85.3 0 -104 C 16.4 -85.3 19.9 -43.7 0 0 Z" transform="translate(300 520) rotate(22)" />
+                <path d="M0 0 C -19.9 -43.7 -16.4 -85.3 0 -104 C 16.4 -85.3 19.9 -43.7 0 0 Z" transform="translate(300 520) rotate(38)" />
+              </g>
+              <g stroke-width="1" stroke-opacity="1" stroke="#f2e3c0">
+                <path d="M0 0 C -13.3 -26 -10.9 -50.8 0 -62 C 10.9 -50.8 13.3 -26 0 0 Z" transform="translate(300 520) rotate(-12)" />
+                <path d="M0 0 C -13.3 -26 -10.9 -50.8 0 -62 C 10.9 -50.8 13.3 -26 0 0 Z" transform="translate(300 520) rotate(0)" />
+                <path d="M0 0 C -13.3 -26 -10.9 -50.8 0 -62 C 10.9 -50.8 13.3 -26 0 0 Z" transform="translate(300 520) rotate(12)" />
+              </g>
+            </g>
+
+            <!-- lily pads -->
+            <g fill="none" stroke="#c9a24b" stroke-width="1.1">
+              <path d="M135 590 L124.2 528.9 A62 62 0 1 0 145.8 528.9 Z" stroke-opacity=".6" />
+              <path d="M135 590 168 609M135 590 128 627M135 590 98 596M135 590 116 557" stroke-opacity=".3" />
+              <path d="M462 615 L454 569.7 A46 46 0 1 0 470 569.7 Z" stroke-opacity=".55" />
+              <path d="M462 615 488 625M462 615 459 643M462 615 435 622M462 615 446 592" stroke-opacity=".28" />
+            </g>
+
+            <!-- floating pearls -->
+            <g fill="#f2e3c0" opacity=".5">
+              <circle cx="196" cy="660" r="3" /><circle cx="216" cy="674" r="2.2" />
+              <circle cx="382" cy="666" r="2.6" /><circle cx="402" cy="654" r="2" />
+            </g>
+
+            <text x="300" y="694" text-anchor="middle" font-family="Jost, sans-serif" font-size="12"
+                  letter-spacing="8" fill="#c9a24b" opacity=".7">MITHILA · 26°N</text>
+          </svg>
+          <figcaption>Ponds of the Mithila belt — where nearly 90% of India's makhana is grown.</figcaption>
+        </figure>
+      </div>
+
+      <div class="story__text">
+        <p class="eyebrow reveal">01 — Origin</p>
+        <h2 class="h2 reveal" data-delay="1">Grown in water.<br /><span class="ital">Finished by hand.</span></h2>
+        <p class="reveal" data-delay="2">
+          In the still, shallow ponds of the Mithila plains — Saharsa, Darbhanga, Madhubani —
+          a thorny aquatic plant called <em>Euryale ferox</em> flowers through the monsoon.
+          Beneath the surface it hides a seed that India has prized for centuries: the makhana.
+        </p>
+        <p class="reveal" data-delay="3">
+          Nothing about it is quick. The ponds are cleared by hand. The seed is sown in April and
+          harvested through winter, mostly by women who wade waist-deep for ten hours a day.
+          What reaches your bowl has passed through no factory line — only through patient hands.
+        </p>
+
+        <blockquote class="pull reveal" data-delay="4">
+          <p>“Most of the country's makhana is pulled from these ponds by women. We simply refuse to let that craft go unnamed.”</p>
+          <cite>Bihan Enterprises · Saharsa</cite>
+        </blockquote>
+
+        <ul class="facts reveal" data-delay="5">
+          <li><span>Source</span><strong>Saharsa, Bihar</strong></li>
+          <li><span>Ingredient</span><strong>Lotus seed — nothing else</strong></li>
+          <li><span>Licence</span><strong>FSSAI 10426280000009</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ Craft / Process ══ -->
+<section class="craft section" id="craft">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow reveal">02 — The Craft</p>
+      <h2 class="h2 reveal" data-delay="1">From pond to pearl,<br /><span class="ital">in six slow movements.</span></h2>
+      <p class="section-head__lede reveal" data-delay="2">
+        Every pack of Taal follows the same route it has followed for generations.
+        No shortcuts, no additives — only water, sun, sand and hand.
+      </p>
+    </header>
+
+    <div class="steps" id="steps">
+      <div class="steps__rail" aria-hidden="true"><span class="steps__fill" id="stepsFill"></span></div>
+
+      <article class="step reveal">
+        <div class="step__num">01</div>
+        <div class="step__icon"><svg viewBox="0 0 48 48"><use href="#ico-pond" /></svg></div>
+        <div class="step__body">
+          <h3>Sowing &amp; tending</h3>
+          <p>The pond bed is cleared of weeds by bare hand each April and the seed sown. For months the water is watched, its depth and clarity tended like a crop above ground.</p>
+          <span class="step__meta">April · Pond preparation</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step__num">02</div>
+        <div class="step__icon"><svg viewBox="0 0 48 48"><use href="#ico-harvest" /></svg></div>
+        <div class="step__body">
+          <h3>The dive harvest</h3>
+          <p>Harvest runs in two passes. Divers bring up the bulk from the mud; a week later women enter the ponds for what remains floating — often half the season's yield, gathered by feel alone.</p>
+          <span class="step__meta">Oct – Dec · Two-stage harvest</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step__num">03</div>
+        <div class="step__icon"><svg viewBox="0 0 48 48"><use href="#ico-sun" /></svg></div>
+        <div class="step__body">
+          <h3>Sun-drying</h3>
+          <p>Seeds are freed from the spongy pod, washed, and spread across bamboo mats. Days of open sun draw the moisture down until the shell turns brittle and the kernel inside turns firm.</p>
+          <span class="step__meta">5 – 7 days · Open sun</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step__num">04</div>
+        <div class="step__icon"><svg viewBox="0 0 48 48"><use href="#ico-grade" /></svg></div>
+        <div class="step__body">
+          <h3>Hand grading</h3>
+          <p>Before a single seed is roasted it is sorted by size and soundness — a slow, practised judgement made by eye and fingertip. The larger pearls are set aside for the Taal pack.</p>
+          <span class="step__meta">By hand · Size &amp; grade</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step__num">05</div>
+        <div class="step__icon"><svg viewBox="0 0 48 48"><use href="#ico-fire" /></svg></div>
+        <div class="step__body">
+          <h3>Sand-roasting</h3>
+          <p>An iron kadhai is charged with sand and heated over flame. Seeds go in and are stirred without pause; the shell cracks, the kernel swells, and each one pops into a pale, airy puff.</p>
+          <span class="step__meta">No oil · Dry roasted</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step__num">06</div>
+        <div class="step__icon"><svg viewBox="0 0 48 48"><use href="#ico-pearl" /></svg></div>
+        <div class="step__body">
+          <h3>Polishing &amp; packing</h3>
+          <p>The husk is rubbed away by hand until the pearl is clean and white, graded once more, then sealed — so that what opens in your kitchen is exactly what left the pond.</p>
+          <span class="step__meta">Sealed fresh · 9-month shelf life</span>
+        </div>
+      </article>
+    </div>
+
+    <aside class="craft__note reveal">
+      <p><strong>A note on hands.</strong> More than sixty percent of the labour in makhana processing — roasting, popping, grading, polishing — is done by women of the Mithila belt. The craft is theirs. We name it.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ══ Pack ══ -->
+<section class="pack section" id="pack">
+  <div class="wrap">
+    <div class="pack__grid">
+      <div class="pack__stage reveal">
+        <div class="pack__ring" aria-hidden="true"></div>
+        <img src="assets/pouch-cut.png" alt="Taal Premium Makhana 100 gram pack" class="pack__img" id="packImg" />
+        <span class="pack__seal">Premium<br />Hand-picked</span>
+      </div>
+
+      <div class="pack__info">
+        <p class="eyebrow reveal">03 — The Pack</p>
+        <h2 class="h2 reveal" data-delay="1">Taal Premium<br /><span class="ital">Makhana</span></h2>
+        <p class="pack__desc reveal" data-delay="2">
+          Large-grade lotus seeds, dry-roasted and hand-polished. Pale, weightless and faintly sweet,
+          with the clean crunch that only a slow roast can give. Nothing added — no oil, no salt, no preservative.
+        </p>
+
+        <ul class="pack__tags reveal" data-delay="3">
+          <li>Rich in protein</li>
+          <li>Rich in fibre</li>
+          <li>Zero cholesterol</li>
+          <li>Gluten free</li>
+        </ul>
+
+        <div class="pack__sizes reveal" data-delay="4" role="group" aria-label="Choose pack size">
+          <button class="size is-active" data-size="100 g" data-price="MRP on pack">100 g</button>
+          <button class="size" data-size="250 g" data-price="MRP on pack">250 g</button>
+          <button class="size" data-size="500 g" data-price="MRP on pack">500 g</button>
+        </div>
+
+        <div class="pack__buy reveal" data-delay="5">
+          <div class="pack__price">
+            <span id="packSize">100 g</span>
+            <small>Net weight · <span id="packPrice">MRP on pack</span></small>
+          </div>
+          <a href="#trade" class="btn btn--gold">Order Enquiry</a>
+        </div>
+
+        <p class="pack__fine reveal" data-delay="6">
+          Packed &amp; marketed by Bihan Enterprises, Chainpur, Chikni Tola, Saharsa, Bihar 852212.
+          Best before nine months from packaging. Store airtight, away from sunlight.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ Nutrition ══ -->
+<section class="nutrition section" id="nutrition">
+  <div class="wrap">
+    <header class="section-head section-head--left">
+      <p class="eyebrow reveal">04 — Nutrition</p>
+      <h2 class="h2 reveal" data-delay="1">Light by nature.<br /><span class="ital">Honest by label.</span></h2>
+    </header>
+
+    <div class="nutrition__grid">
+      <div class="nutrition__chart reveal">
+        <svg viewBox="0 0 240 240" class="donut" role="img" aria-label="Macronutrient split per 100 grams: carbohydrates 84.9%, protein 9.5%, fat 0.5%">
+          <circle cx="120" cy="120" r="92" class="donut__track" />
+          <circle cx="120" cy="120" r="92" class="donut__seg donut__seg--carb" />
+          <circle cx="120" cy="120" r="92" class="donut__seg donut__seg--protein" />
+          <circle cx="120" cy="120" r="92" class="donut__seg donut__seg--fat" />
+        </svg>
+        <div class="nutrition__donut-label">
+          <strong>382</strong>
+          <span>kcal / 100g</span>
+        </div>
+        <ul class="legend">
+          <li><i class="c-carb"></i> Carbohydrates <b>84.9%</b></li>
+          <li><i class="c-protein"></i> Protein <b>9.5%</b></li>
+          <li><i class="c-fat"></i> Total fat <b>0.5%</b></li>
+        </ul>
+      </div>
+
+      <div class="nutrition__table reveal" data-delay="2">
+        <table>
+          <caption>Nutrition facts · per 100 g</caption>
+          <tbody>
+            <tr><th>Energy</th><td>382 kcal</td></tr>
+            <tr><th>Total fat</th><td>0.5 %</td></tr>
+            <tr><th>Cholesterol</th><td>0 mg</td></tr>
+            <tr><th>Carbohydrates</th><td>84.90 %</td></tr>
+            <tr><th>Protein</th><td>9.50 %</td></tr>
+            <tr><th>Zinc</th><td>66 mg</td></tr>
+            <tr><th>Phosphorus</th><td>2397 mg</td></tr>
+            <tr><th>Iron</th><td>2236 mg</td></tr>
+          </tbody>
+        </table>
+        <p class="nutrition__fine">Values as declared on pack. Ingredients: lotus seed. Contains no added oil, salt, sugar or preservative.</p>
+      </div>
+
+      <div class="nutrition__cards">
+        <div class="ncard reveal" data-delay="3">
+          <span>Protein</span>
+          <strong>9.5<span>%</span></strong>
+          <p>A plant protein snack that actually keeps you full between meals.</p>
+        </div>
+        <div class="ncard reveal" data-delay="4">
+          <span>Fat</span>
+          <strong>0.5<span>%</span></strong>
+          <p>Almost fat-free — and roasted dry, so no oil is added in the making.</p>
+        </div>
+        <div class="ncard reveal" data-delay="5">
+          <span>Cholesterol</span>
+          <strong>0<span>mg</span></strong>
+          <p>Nothing to check, nothing to count. Just lotus seed.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ Rituals ══ -->
+<section class="rituals section" id="rituals">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow reveal">05 — Rituals</p>
+      <h2 class="h2 reveal" data-delay="1">Three ways to serve<br /><span class="ital">a royal crunch.</span></h2>
+    </header>
+
+    <div class="ritual-grid">
+      <article class="ritual reveal">
+        <span class="ritual__no">i</span>
+        <h3>Ghee &amp; rock salt</h3>
+        <p class="ritual__time">4 minutes · Evening</p>
+        <p>Warm a teaspoon of ghee, toss in a handful of makhana and stir until they colour at the edges. Finish with pink salt and crushed pepper.</p>
+        <ul><li>1 cup Taal makhana</li><li>1 tsp ghee</li><li>Rock salt, pepper</li></ul>
+      </article>
+
+      <article class="ritual reveal" data-delay="1">
+        <span class="ritual__no">ii</span>
+        <h3>Makhana kheer</h3>
+        <p class="ritual__time">25 minutes · Festive</p>
+        <p>Simmer full-fat milk with sugar and cardamom, add lightly crushed makhana and cook until soft. Rest, then scatter with almonds and saffron.</p>
+        <ul><li>1 litre milk</li><li>2 cups makhana</li><li>Saffron, cardamom</li></ul>
+      </article>
+
+      <article class="ritual reveal" data-delay="2">
+        <span class="ritual__no">iii</span>
+        <h3>Chai-time roast</h3>
+        <p class="ritual__time">6 minutes · Anytime</p>
+        <p>Dry-roast makhana in a hot pan, then dust with chilli, lime and a pinch of chaat masala. Cool completely before storing — if any survive.</p>
+        <ul><li>2 cups makhana</li><li>Chilli, lime</li><li>Chaat masala</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ Trade ══ -->
+<section class="trade section" id="trade">
+  <div class="wrap">
+    <div class="trade__grid">
+      <div class="trade__copy">
+        <p class="eyebrow reveal">06 — Trade</p>
+        <h2 class="h2 reveal" data-delay="1">Stock Taal.<br /><span class="ital">From the source itself.</span></h2>
+        <p class="reveal" data-delay="2">
+          Bihan Enterprises packs at origin in Saharsa — no middlemen, no re-grading between pond and pack.
+          We supply retailers, distributors, private-label programmes and export buyers across India.
+        </p>
+        <ul class="trade__list reveal" data-delay="3">
+          <li><span>01</span> Retail &amp; distributor supply, pan-India dispatch</li>
+          <li><span>02</span> Private label &amp; custom pack sizes</li>
+          <li><span>03</span> FSSAI licensed · 10426280000009</li>
+          <li><span>04</span> Bulk grades: 4+, 5+, 6+ sutta</li>
+        </ul>
+      </div>
+
+      <form class="trade__form reveal" data-delay="4" id="enquiry" novalidate>
+        <h3>Send an enquiry</h3>
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="f-mail">Email</label>
+          <input id="f-mail" name="email" type="email" placeholder="you@company.com" required />
+        </div>
+        <div class="field">
+          <label for="f-type">Enquiry type</label>
+          <select id="f-type" name="type">
+            <option>Retail order</option>
+            <option>Distributor / wholesale</option>
+            <option>Private label</option>
+            <option>Export</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Message</label>
+          <textarea id="f-msg" name="message" rows="3" placeholder="Quantity, city, pack size…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--gold btn--block">Send Enquiry</button>
+        <p class="form-note">We reply within two working days. Or write to <a href="mailto:hello@taalmakhana.com">hello@taalmakhana.com</a>.</p>
+        <p class="form-ok" id="formOk" hidden>Thank you — your enquiry is noted. Our team will be in touch shortly.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="faq section">
+  <div class="wrap wrap--narrow">
+    <header class="section-head section-head--left">
+      <p class="eyebrow reveal">07 — Questions</p>
+      <h2 class="h2 reveal" data-delay="1">Before you open<br /><span class="ital">the pack.</span></h2>
+    </header>
+
+    <div class="acc" id="acc">
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">Is Taal makhana fried?<i></i></button>
+        <div class="acc__a"><p>No. It is dry roasted in heated sand, the traditional Mithila method. No oil is used at any stage, which is why the fat content reads 0.5%.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">How long does it keep?<i></i></button>
+        <div class="acc__a"><p>Nine months from the date of packaging. Keep the pack sealed and store it airtight, away from sunlight and moisture. Once opened, transfer to an airtight jar.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">Why does the colour vary between packs?<i></i></button>
+        <div class="acc__a"><p>Because it is a crop, not a formula. Sun-drying and the sand roast give each batch its own faint variation in shade — from ivory to warm cream. That is the honest colour of lotus seed.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">Is it suitable for children?<i></i></button>
+        <div class="acc__a"><p>Yes — makhana is a traditional snack for all ages. For very young children, break the puffs and serve with supervision.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">Do you supply wholesale?<i></i></button>
+        <div class="acc__a"><p>We do. Bihan Enterprises supplies retailers, distributors and private-label buyers from Saharsa, Bihar. Use the enquiry form above with your city and quantity.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ Footer ══ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <img class="foot__mark" src="assets/taal-logo.svg" alt="Taal Premium Makhana" />
+        <p>Premium Makhana<br />Pure Goodness of Nature</p>
+      </div>
+      <div class="foot__cols">
+        <div>
+          <h4>Explore</h4>
+          <a href="#story">Origin</a>
+          <a href="#craft">The Craft</a>
+          <a href="#nutrition">Nutrition</a>
+          <a href="#rituals">Rituals</a>
+        </div>
+        <div>
+          <h4>Buy</h4>
+          <a href="#pack">The Pack</a>
+          <a href="#trade">Wholesale</a>
+          <a href="#trade">Private label</a>
+          <a href="#trade">Export</a>
+        </div>
+        <div>
+          <h4>Reach us</h4>
+          <p>Bihan Enterprises<br />Chainpur, Chikni Tola<br />Saharsa, Bihar — 852212</p>
+          <a href="mailto:hello@taalmakhana.com">hello@taalmakhana.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <span>© <span id="year">2026</span> Taal · Bihan Enterprises</span>
+      <span>FSSAI Lic. No. 10426280000009</span>
+      <span>Made in Mithila, Bihar</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
